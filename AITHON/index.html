@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Intelligent Campus Information System</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <header>
+        <h1>Intelligent Campus Information System</h1>
+        <nav>
+            <ul id="nav-list">
+                <li><a href="#" data-section="chatbot" class="active">Chatbot</a></li>
+                <li><a href="#" data-section="academic">Academic Schedules</a></li>
+                <li><a href="#" data-section="facilities">Facility Timings</a></li>
+                <li><a href="#" data-section="events">Campus Events</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="chatbot" class="section active">
+            <div id="chat-window">
+                <div id="chat-messages"></div>
+                <form id="chat-form">
+                    <input type="text" id="chat-input" placeholder="Ask me about campus info..." autocomplete="off" />
+                    <button type="submit">Send</button>
+                </form>
+            </div>
+        </section>
+        <section id="academic" class="section">
+            <h2>Academic Schedules</h2>
+            <div id="academic-content"></div>
+        </section>
+        <section id="facilities" class="section">
+            <h2>Facility Timings</h2>
+            <div id="facilities-content"></div>
+        </section>
+        <section id="events" class="section">
+            <h2>Campus Events</h2>
+            <div id="events-content"></div>
+        </section>
+    </main>
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
